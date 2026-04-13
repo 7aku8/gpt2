@@ -1,11 +1,3 @@
-# KAPITAN BOMBA – mega kompilacja #1 (odc. 1-101)
-
-**Źródło:** https://www.youtube.com/watch?v=glIBpPiMpVs
-
----
-
-## Transkrypcja
-
 **[00:00]** Galaktyka Kurwiks została opanowana przez złych kosmitów!
 
 **[00:04]** Pokonać ich może tylko załoga Gwiezdnego Patrolu!
