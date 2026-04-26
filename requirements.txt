@@ -2,3 +2,5 @@ yt-dlp
 faster-whisper
 pydub
 requests
+
+torch~=2.11.0
